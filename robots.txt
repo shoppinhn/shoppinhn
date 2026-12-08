@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shoppinhn.github.io/sitemap.xml

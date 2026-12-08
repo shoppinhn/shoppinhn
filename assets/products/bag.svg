@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+<rect width="900" height="700" rx="40" fill="#fff7f3"/>
+<circle cx="715" cy="135" r="115" fill="#ffd9cd"/>
+<path d="M355 210 L300 270 L355 320 L385 290 V520 H515 V290 L545 320 L600 270 L545 210 L500 185 C470 215 430 215 400 185 Z" fill="#F29A7A"/>
+<rect x="370" y="350" width="160" height="80" rx="14" fill="#fff"/>
+<text x="450" y="382" font-family="Arial" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2937">SHOPPINHN</text>
+<text x="450" y="408" font-family="Arial" text-anchor="middle" font-size="12" font-weight="700" fill="#F29A7A">FASHION</text>
+<text x="55" y="80" font-family="Arial" font-size="32" font-weight="700" fill="#1f2937">City Carry Bag</text>
+<text x="55" y="118" font-family="Arial" font-size="15" font-weight="700" fill="#F29A7A">ACCESSORIES</text>
+</svg>

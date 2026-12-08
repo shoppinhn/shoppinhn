@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="shoppinhn Fashion - modern clothing and fashion company.">
+<title>shoppinhn Fashion</title>
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">Women · Men · Streetwear · Denim · Accessories</div>
+<header><div class="container nav">
+<a href="#home"><img src="assets/logo.svg" class="logo" alt="shoppinhn Fashion"></a>
+<nav><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<a class="navbtn" href="#shop">Explore Collection</a>
+</div></header>
+
+<section class="hero" id="home"><div class="container hero-grid">
+<div><span class="eyebrow">MODERN CLOTHING & STYLE</span><h1>Everyday fashion with a confident point of view.</h1>
+<p>shoppinhn Fashion presents casual wear, streetwear, seasonal collections, men's and women's apparel, denim and accessories in a premium mamey-and-white experience.</p>
+<div class="actions"><a class="btn primary" href="#shop">Shop Demo Collection</a><a class="btn secondary" href="#collections">Explore Categories</a></div></div>
+<div class="hero-art"><div class="shirt"><span>SHOPPINHN<br><small>FASHION</small></span></div></div>
+</div></section>
+
+<section class="section" id="shop"><div class="container">
+<div class="head"><div><span class="eyebrow">DEMO COLLECTION</span><h2>Modern pieces for everyday style.</h2></div><p>All names, prices and product information are demo content. Replace them with verified information before commercial use.</p></div>
+<div class="toolbar"><div class="filters">
+<button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Women">Women</button><button class="filter" data-filter="Men">Men</button><button class="filter" data-filter="Denim">Denim</button><button class="filter" data-filter="Outerwear">Outerwear</button><button class="filter" data-filter="Accessories">Accessories</button>
+</div><select id="sort"><option value="featured">Featured</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name: A-Z</option></select></div>
+<div id="grid" class="grid"></div>
+</div></section>
+
+<section class="collections section" id="collections"><div class="container"><div class="center"><span class="eyebrow">COLLECTIONS</span><h2>Build a wardrobe that feels easy and current.</h2></div>
+<div class="cards"><article><b>01</b><h3>Women's Clothing</h3><p>Dresses, tops, jeans, jackets and seasonal essentials.</p></article><article><b>02</b><h3>Men's Clothing</h3><p>T-shirts, shirts, denim, hoodies and casual basics.</p></article><article><b>03</b><h3>Streetwear</h3><p>Relaxed silhouettes, urban layers and modern everyday looks.</p></article><article><b>04</b><h3>Accessories</h3><p>Bags, caps, belts and lifestyle fashion pieces.</p></article></div></div></section>
+
+<section class="feature" id="about"><div><span class="eyebrow light">SHOPPINHN FASHION</span><h2>Style that moves between casual and polished.</h2><p>A professional fashion experience built around organized collections, clear product information and modern presentation.</p><a class="btn white" href="#shop">Explore Products</a></div><div class="look"><div class="outfit"></div></div></section>
+
+<section class="section faq" id="faq"><div class="container"><div class="head"><div><span class="eyebrow">FAQ</span><h2>Important website information.</h2></div></div>
+<details><summary>Are the products and prices real?</summary><p>No. These products and prices are demo content created for this website design.</p></details>
+<details><summary>Can I publish this on GitHub Pages?</summary><p>Yes. index.html is placed directly in the root of the ZIP.</p></details>
+<details><summary>Can I replace the products later?</summary><p>Yes. Replace them with verified names, photos, sizes, colors, materials, prices and availability.</p></details>
+</div></section>
+
+<section class="contact" id="contact"><div class="container contact-grid"><div><span class="eyebrow light">CONTACT</span><h2>Fashion inquiries and customer support.</h2><p>Use this section for product, sizing, customer support or partnership inquiries.</p></div>
+<form id="form"><input required placeholder="Name"><input type="email" required placeholder="Email"><select><option>Product information</option><option>Size & fit</option><option>Customer support</option><option>Partnership</option></select><textarea rows="5" placeholder="How can we help?"></textarea><button class="btn white">Send Demo Inquiry</button><small>Demo form only. Connect your official secure contact workflow before commercial use.</small></form>
+</div></section>
+
+<footer><div class="container foot"><img src="assets/logo.svg" class="logo" alt="shoppinhn Fashion"><p>Modern clothing, casual wear, streetwear, seasonal fashion, denim and accessories.</p></div><div class="container copyright">© 2026 shoppinhn Fashion · Demo website</div></footer>
+
+<div id="overlay"></div><div id="modal" class="modal"><div class="modal-card"><button id="close">×</button><img id="mimg"><div class="modal-copy"><span id="mcat" class="eyebrow"></span><h2 id="mname"></h2><strong id="mprice"></strong><div class="sizes"><span>S</span><span>M</span><span>L</span><span>XL</span></div><a class="btn primary" id="mcontact" href="#contact">Ask About This Product</a></div></div></div>
+<script src="script.js"></script>
+</body></html>
